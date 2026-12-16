@@ -9,6 +9,7 @@
 NOTE: This container requires its' own macvlan network so it can auto discover your Alta Labs products.</Overview>
   <Category>Network:Management</Category>
   <WebUI>https://[IP]</WebUI>
+  <Project>https://github.com/jgosnell56/Unraid_Templates</Project>
   <TemplateURL>https://raw.githubusercontent.com/jgosnell56/Unraid_Templates/main/templates/my-alta-control.xml</TemplateURL>
   <Icon>https://media.alta.inc/portal/logos/company/Alta_Labs_Stacked_Logo/Primary/Alta_Stacked_Logo_Primary_Color.png</Icon>
   <ExtraParams>-t -i --cgroupns=host --tmpfs /run --tmpfs /run/lock --security-opt seccomp=unconfined --add-host=local.manage.alta.inc:0.0.0.255</ExtraParams>

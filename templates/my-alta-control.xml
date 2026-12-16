@@ -15,7 +15,7 @@
 NOTE: This container requires its' own macvlan network so it can auto discover your Alta Labs products.</Overview>
   <Category>Network:Management</Category>
   <WebUI>https://[IP]</WebUI>
-  <TemplateURL/>
+  <TemplateURL>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_PLUGIN_REPO/main/templates/example-app.xml</TemplateURL>
   <Icon>https://media.alta.inc/portal/logos/company/Alta_Labs_Stacked_Logo/Primary/Alta_Stacked_Logo_Primary_Color.png</Icon>
   <ExtraParams>-t -i --cgroupns=host --tmpfs /run --tmpfs /run/lock --security-opt seccomp=unconfined --add-host=local.manage.alta.inc:0.0.0.255</ExtraParams>
   <PostArgs/>

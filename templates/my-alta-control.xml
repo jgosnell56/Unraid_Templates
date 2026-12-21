@@ -11,7 +11,7 @@ NOTE: This container requires its' own macvlan network so it can auto discover y
   <WebUI>https://[IP]</WebUI>
   <Project>https://github.com/jgosnell56/Unraid_Templates</Project>
   <TemplateURL>https://raw.githubusercontent.com/jgosnell56/Unraid_Templates/main/templates/my-alta-control.xml</TemplateURL>
-  <Icon>https://media.alta.inc/portal/logos/company/Alta_Labs_Stacked_Logo/Primary/Alta_Stacked_Logo_Primary_Color.png</Icon>
+  <Icon>https://raw.githubusercontent.com/jgosnell56/Unraid_Templates/main/images/my-alta-control-icon.png</Icon>
   <ExtraParams>-t -i --cgroupns=host --tmpfs /run --tmpfs /run/lock --security-opt seccomp=unconfined --add-host=local.manage.alta.inc:0.0.0.255</ExtraParams>
   <DateInstalled>1795187513</DateInstalled>
   <Requires>1. You will need a free license from https://manage.alta.inc/control&#13;
